@@ -1,8 +1,12 @@
 # 👩🏻‍💻 Kauan Souza Lima
 
-**`Desenvolvedor FullStack`**
+Desenvolvedor Full Stack | Java | Spring Boot | Angular | React
 
-Sou um desenvolvedor fullstack apaixonado por tecnologia e por transformar ideias em soluções digitais. Tenho experiência profissional em back-end com Java, Spring Boot e PostgreSQL, MongoDB, JS, Node e no front-end com React, Angular e ferramentas modernas de interface. Já desenvolvi sistemas completos com funcionalidades como autenticação, dashboards interativos com gráficos, gerenciamento de usuários e produtos, entre outros.
+Atuo na POUPEX com sistemas bancários robustos e complexos, microsserviços, mensageria com RabbitMQ e SDD (Spec-Driven Development).
+
+Stack: Java, Spring Boot, APIs REST, Angular, React, PostgreSQL, NoSQL, Docker, Kubernetes, Jenkins e CI/CD.
+
+Formado em Análise e Desenvolvimento de Sistemas (IESB) e cursando Inteligência Artificial (Gran Faculdade, 3º semestre). Inglês intermediário.
 
 ---
 
